@@ -1,0 +1,6 @@
+Software Engineer Remote, 01/2025 – 03/2025
+Nextsoft – PT. Paramdaksa Teknologi Nusantara
+• Refactored over 50 legacy JSP-based applications over 100,000+ lines of code by following service-oriented-architecture.
+• Analysed and mitigated XSS vulnerabilities by input validation and implemented internal secure coding standards.
+• Translated old jQuery-based code to CSS3 and VanillaJS thus reducing dependency overhead and improving maintainability. 
+• Refactored coupled monolithic JavaScript, CSS, and JSP into service-oriented-architecture improving targeted scalability
